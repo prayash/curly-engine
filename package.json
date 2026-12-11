@@ -19,6 +19,6 @@
   },
   "homepage": "https://github.com/prayash/curly-engine#readme",
   "devDependencies": {
-    "netlify-shortener": "^1.0.3"
+    "netlify-shortener": "^2.4.0"
   }
 }
